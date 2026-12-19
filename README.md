@@ -136,6 +136,7 @@ This paper presents a systematic and pipeline-oriented survey of **Graph4LLM**. 
 - (NeurIPS 2023) **CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society** [[Paper]](https://arxiv.org/abs/2303.17760) 
 - (AAAI 2026) **S‑DAG: A Subject‑Based Directed Acyclic Graph for Multi‑Agent Heterogeneous Reasoning** [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/40180)
 - (AAAI 2024) **TAPE: Leveraging Agent Topology for Cooperative Multi‑Agent Policy Gradient** [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/29699/31197)
+- (STAI-X 2026) **NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning** [[Paper]](https://arxiv.org/abs/2605.16757)
 
 #### Dynamic Topology
 
